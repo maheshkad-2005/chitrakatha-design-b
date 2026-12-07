@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 900" width="700" height="900">
+  <rect width="700" height="900" fill="#ecebe8"/>
+  <path d="M0 0L700 900M700 0L0 900" stroke="#d6d4cf" stroke-width="2.8000000000000003"/>
+  <rect x="14" y="14" width="672" height="872" fill="none" stroke="#a8a49c" stroke-width="2.8000000000000003" stroke-dasharray="14 10.5"/>
+  <rect x="112" y="338" width="476" height="224" rx="14" fill="#ffffff" opacity="0.92"/>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <text x="350" y="401" font-size="35" font-weight="600" fill="#111111">Hero, side</text>
+    <text x="350" y="471" font-size="56" font-weight="700" fill="#d9381e">700 × 900 px</text>
+    <text x="350" y="520" font-size="25.2" fill="#6b6760">7:9 · JPG/WebP · ≤ 250 KB</text>
+  </g>
+</svg>

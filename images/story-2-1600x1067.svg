@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1067" width="1600" height="1067">
+  <rect width="1600" height="1067" fill="#ecebe8"/>
+  <path d="M0 0L1600 1067M1600 0L0 1067" stroke="#d6d4cf" stroke-width="4.268"/>
+  <rect x="21.34" y="21.34" width="1557.32" height="1024.32" fill="none" stroke="#a8a49c" stroke-width="4.268" stroke-dasharray="21.34 16.005"/>
+  <rect x="437.22" y="362.78" width="725.56" height="341.44" rx="21.34" fill="#ffffff" opacity="0.92"/>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <text x="800" y="458.81" font-size="53.35" font-weight="600" fill="#111111">Featured story</text>
+    <text x="800" y="565.51" font-size="85.36" font-weight="700" fill="#d9381e">1600 × 1067 px</text>
+    <text x="800" y="640.2" font-size="38.412" fill="#6b6760">1600:1067 · JPG/WebP · ≤ 400 KB</text>
+  </g>
+</svg>

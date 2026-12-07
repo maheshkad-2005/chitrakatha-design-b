@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" width="1920" height="1080">
+  <rect width="1920" height="1080" fill="#ecebe8"/>
+  <path d="M0 0L1920 1080M1920 0L0 1080" stroke="#d6d4cf" stroke-width="4.32"/>
+  <rect x="21.6" y="21.6" width="1876.8" height="1036.8" fill="none" stroke="#a8a49c" stroke-width="4.32" stroke-dasharray="21.6 16.200000000000003"/>
+  <rect x="592.8" y="367.2" width="734.4000000000001" height="345.6" rx="21.6" fill="#ffffff" opacity="0.92"/>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <text x="960" y="464.4" font-size="54" font-weight="600" fill="#111111">Film cover</text>
+    <text x="960" y="572.4" font-size="86.4" font-weight="700" fill="#d9381e">1920 × 1080 px</text>
+    <text x="960" y="648" font-size="38.88" fill="#6b6760">16:9 · JPG/WebP · ≤ 400 KB</text>
+  </g>
+</svg>

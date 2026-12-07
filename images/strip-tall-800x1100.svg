@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1100" width="800" height="1100">
+  <rect width="800" height="1100" fill="#ecebe8"/>
+  <path d="M0 0L800 1100M800 0L0 1100" stroke="#d6d4cf" stroke-width="3.2"/>
+  <rect x="16" y="16" width="768" height="1068" fill="none" stroke="#a8a49c" stroke-width="3.2" stroke-dasharray="16 12"/>
+  <rect x="128" y="422" width="544" height="256" rx="16" fill="#ffffff" opacity="0.92"/>
+  <g font-family="Segoe UI, Arial, sans-serif" text-anchor="middle">
+    <text x="400" y="494" font-size="40" font-weight="600" fill="#111111">Gallery strip</text>
+    <text x="400" y="574" font-size="64" font-weight="700" fill="#d9381e">800 × 1100 px</text>
+    <text x="400" y="630" font-size="28.8" fill="#6b6760">8:11 · JPG/WebP · ≤ 250 KB</text>
+  </g>
+</svg>
